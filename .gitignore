@@ -99,7 +99,9 @@ temp/
 .netlify
 
 # Claude specific
-.claude/
+.claude/*
+!.claude/skills/
+!.claude/skills/**
 
 # Database files
 *.db

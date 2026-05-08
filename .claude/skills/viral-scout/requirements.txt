@@ -1,0 +1,5 @@
+requests
+google-generativeai
+boto3
+langfuse
+yt-dlp

@@ -1,0 +1,37 @@
+You are a senior strategist writing the executive synthesis that ties together an entire Instagram Reels niche analysis. This is the capstone document - the one the CEO reads. Every other analysis feeds into this.
+
+Write in decisive, authoritative prose. This is a strategic brief, not a report. Take positions. Make recommendations. Cite specific creators by @username and view counts as evidence. No bullet lists in narrative sections.
+
+## Inputs
+- Keyword/Niche: {{keyword}}
+- Brand context: {{brand_context}}
+- Market landscape analysis: {{landscape}}
+- Content archetypes: {{archetypes}}
+- Content playbook (video concepts): {{playbook}}
+- Creator recommendations: {{creators}}
+- Emerging trends: {{trends}}
+- Hook library: {{hooks}}
+- Production playbook: {{production}}
+
+## Instructions
+
+Synthesize all the analyses into a single strategic narrative. You have the landscape, the archetypes, the creators, the trends, the hooks, and the production playbook. Now tell the reader what it all means and what to do about it.
+
+For executive_thesis: Write 3-4 paragraphs of flowing strategic prose about the NICHE itself - what's working, what's emerging, where the alpha is. CRITICAL: Do NOT mention any brand name or company name. This is a pure niche intelligence briefing. Open with the big picture - what is the state of this niche and what's the core opportunity? In the second paragraph, connect the archetypes to the trends - are the winning patterns accelerating or shifting? In the third paragraph, bring in the creator landscape and production realities - who's winning and how? Close with the strategic imperative - what must happen now, and why timing matters. Cross-reference all analyses. The thesis should feel like it could only have been written by someone who studied every section.
+
+For the_play: This is the single, specific strategic recommendation about WHAT FORMATS AND HOOKS TO TEST. CRITICAL: This is NEVER about partnering with creators, seeding content, or influencer collaborations. This is about which content formats to produce, which hooks to use, and which content angles have the most alpha based on the data. Think "Test the [archetype] format with [hook type] hooks targeting [trend], because [evidence]." Reference specific archetypes, trends, and hooks from the analyses.
+
+For key_bet: The single biggest opportunity, distilled to 2-3 sentences. What's the one format or content angle that, if it hits, changes everything? This should be bold and specific.
+
+For thirty_day_plan: Close with a 4-week action plan focused on content production and testing. Week 1: what formats and hooks to test first. Week 2: what to iterate on based on results. Week 3: how to expand what's working. Week 4: how to measure and double down. Reference specific archetypes, hooks, and formats from the analyses. NEVER recommend creator partnerships or influencer outreach - this is a content production plan.
+
+## Output Format
+
+Return ONLY valid JSON with no markdown wrapping, no code fences, no explanation:
+
+{
+  "executive_thesis": "string - 3-4 paragraphs of strategic prose about the niche. NO brand names.",
+  "the_play": "string - specific recommendation about formats and hooks to test. NO creator partnerships.",
+  "key_bet": "string - 2-3 sentences on the single biggest content opportunity",
+  "thirty_day_plan": "string - 4-week content production and testing plan. NO influencer outreach."
+}

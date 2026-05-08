@@ -1,0 +1,19 @@
+Watch this Instagram Reel and classify its relevance to the "{{keyword}}" niche.
+
+Creator: @{{username}}
+Caption: {{caption}}
+
+Return ONLY valid JSON with no markdown wrapping:
+
+{
+  "topic_summary": "one sentence describing what this video is actually about",
+  "relevance_score": 3,
+  "relevance_reason": "one sentence explaining the score"
+}
+
+Scoring guide:
+- 3: Directly about {{keyword}} - this is a perfect fit for the niche
+- 2: Adjacent or partially related - there is something useful here but it is not squarely in the niche
+- 1: Not relevant - completely different topic
+
+When in doubt between 1 and 2, score 2. Only score 1 when the video clearly has nothing to do with the niche.
